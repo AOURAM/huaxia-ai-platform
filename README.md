@@ -3,7 +3,10 @@
 **A full-stack community platform that turns scattered international-student experiences in China into structured, searchable knowledge.**
 
 **Designed and developed independently by Maroua El Messari**  
-**Status:** Working local application · Public deployment in progress
+**Status:** Live demo deployed  
+**Live Demo:** [Access Huaxia AI Platform](https://huaxia-ai-platform.pages.dev)
+
+> AI features are disabled in the hosted demo; the local application supports AI integration.
 
 ![Huaxia landing page](docs/images/landing-page.png)
 
@@ -139,3 +142,9 @@ The evaluation used a limited dataset of 114 posts and a small group of testers.
 **Role:** Sole developer — architecture, frontend, backend, database, AI integration, and testing.
 
 *Screenshots and diagrams document the implemented application.*
+
+## License
+
+Copyright © 2026 Maroua El Messari.
+
+This project is distributed under a proprietary software license. See the [LICENSE](LICENSE) file for permitted use and collaboration terms.
